@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "actions": [
+    {
+      "id": "research-gap",
+      "icon": "ResearchGapIcon",
+      "color": "#FAD1AF",
+      "skillMapping": "literature-review",
+      "prompts": [
+        {
+          "id": "research-gap-aigc"
+        }
+      ]
+    },
+    {
+      "id": "writing-assistant",
+      "icon": "WritingAssistantIcon",
+      "color": "#C3DBB8",
+      "skillMapping": "writing",
+      "prompts": [
+        {
+          "id": "writing-paper-review"
+        }
+      ]
+    },
+    {
+      "id": "literature-review",
+      "icon": "LiteratureReviewIcon",
+      "color": "#EBB6F6",
+      "skillMapping": "literature-review",
+      "prompts": [
+        {
+          "id": "lit-review-field"
+        }
+      ]
+    },
+    {
+      "id": "theory-framework",
+      "icon": "TheoryFrameworkIcon",
+      "color": "#B8CDFF",
+      "skillMapping": "literature-review",
+      "prompts": [
+        {
+          "id": "theory-match"
+        }
+      ]
+    }
+  ]
+}

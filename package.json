@@ -1,0 +1,26 @@
+{
+  "name": "x-claw",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "app",
+    "server",
+    "auth"
+  ],
+  "scripts": {
+    "dev:claw": "pnpm --filter app dev",
+    "dev:server": "pnpm --filter server start",
+
+    "build:claw": "pnpm --filter app build",
+    "build:claw:xtest": "pnpm --filter app build:xtest",
+
+    "build:auth": "pnpm --filter auth build",
+    "build:auth:xtest": "pnpm --filter auth build:xtest",
+
+    "dev:all": "concurrently \"pnpm -F app dev\" \"pnpm -F auth dev\" \"pnpm -F server start\"",
+    "build:all": "pnpm -r build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}

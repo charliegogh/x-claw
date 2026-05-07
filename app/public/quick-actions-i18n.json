@@ -1,0 +1,139 @@
+{
+  "zh": {
+    "research-gap": {
+      "label": "智能文献检索",
+      "description": "整合大模型自然语言处理和语义理解技术，支持自然语言输入，智能识别检索意图",
+      "tag": "智能文献检索",
+      "tagColor": "orange",
+      "example": "检索人工智能在医疗领域的应用文献",
+      "prompts": {
+        "research-gap-aigc": {
+          "label": "智能文献检索",
+          "description": "整合大模型自然语言处理和语义理解技术，支持自然语言输入，智能识别检索意图",
+          "prompt": "检索人工智能在医疗领域的应用文献"
+        }
+      }
+    },
+    "writing-assistant": {
+      "label": "Al论文预审",
+      "description": "AI全面解析论文，一键生成预审报告",
+      "tag": "Al论文预审",
+      "tagColor": "green",
+      "example": "请帮我评审这篇论文并输出评审报告",
+      "prompts": {
+        "writing-paper-review": {
+          "label": "Al论文预审",
+          "description": "AI全面解析论文，一键生成预审报告",
+          "prompt": "请帮我评审这篇论文并输出评审报告"
+        }
+      }
+    },
+    "literature-review": {
+      "label": "实时为您推荐",
+      "description": "以用户画像为核心，打造个性化荐读助手。",
+      "tag": "实时为您推荐",
+      "tagColor": "purple",
+      "example": "推荐10篇适合我阅读的文献；推荐 5 篇生成式人工智能领域的文献",
+      "prompts": {
+        "lit-review-field": {
+          "label": "实时为您推荐",
+          "description": "以用户画像为核心，打造个性化荐读助手",
+          "prompt": "输入内容，即可一键智能荐文。例：推荐10篇适合我阅读的文献；推荐 5 篇生成式人工智能领域的文献"
+        }
+        
+      }
+    },
+    "theory-framework": {
+      "label": "找到有潜力的研究方向",
+      "description": "输入你感兴趣的大领域，小研从文献、政策、实践三源交叉分析。",
+      "tag": "文献综述",
+      "tagColor": "blue",
+      "example": "帮我找找AIGC在教育领域还有什么没被人研究",
+      "prompts": {
+        "theory-match": {
+          "label": "帮我找找AIGC在教育领域还有什么没被人研究",
+          "description": "交叉分析研究空白与理论缺口",
+          "prompt": "请帮我从理论视角分析AIGC在教育领域的研究空白：\n\n1. 梳理目前已有的理论解释框架\n2. 找出理论解释力不足的现象\n3. 识别可以引入的跨学科理论\n4. 提出理论创新的可能路径\n\n输出：3-5个具有理论创新价值的研究切入点。"
+        }
+      }
+    }
+  },
+  "en": {
+    "research-gap": {
+      "label": "Find Promising Research Directions",
+      "description": "Enter your field of interest and Xiaoyan cross-analyzes from literature, policy, and practice.",
+      "tag": "Literature Review",
+      "tagColor": "orange",
+      "example": "Find unexplored research gaps in AIGC for education",
+      "prompts": {
+        "research-gap-aigc": {
+          "label": "Find unexplored research gaps in AIGC for education",
+          "description": "Cross-analyze research gaps from literature, policy, and practice",
+          "prompt": "Please analyze the current state of AIGC (AI-Generated Content) research in education and identify underexplored research gaps.\n\nAnalyze from three dimensions:\n1. Academic literature: High-frequency topics and neglected edge issues in the past 5 years\n2. Policy documents: Gaps between educational AI policy directions and practical implementation\n3. Practice applications: Phenomena in frontline education lacking theoretical support\n\nOutput: 3-5 promising research directions with explanations of the gaps and feasible entry points."
+        },
+        "research-gap-custom": {
+          "label": "Analyze research gaps in my field",
+          "description": "Custom field research gap analysis",
+          "prompt": "Please analyze the current state and gaps in the following research field:\n\n[Field]: (Please fill in your research field)\n\nAnalysis dimensions:\n1. Mainstream research directions and high-frequency keywords in the past 5 years\n2. Neglected or under-researched sub-topics\n3. Potential interdisciplinary opportunities\n4. Gaps between practical needs and theoretical research\n\nOutput: 3-5 research directions with publication potential, explaining the innovation points."
+        }
+      }
+    },
+    "writing-assistant": {
+      "label": "Find Promising Research Directions",
+      "description": "Enter your field of interest and Xiaoyan cross-analyzes from literature, policy, and practice.",
+      "tag": "Writing Assistant",
+      "tagColor": "green",
+      "example": "Find unexplored research gaps in AIGC for education",
+      "prompts": {
+        "writing-paper-review": {
+          "label": "Pre-review my paper methodology section",
+          "description": "Professional review of research methodology",
+          "prompt": "Please pre-review the methodology section of my paper, focusing on:\n\n1. Reasonableness of research design (alignment between research questions and methods)\n2. Representativeness of sample selection\n3. Reliability and validity of data collection tools\n4. Appropriateness of analysis methods\n5. Research ethics considerations\n\nPlease identify issues and provide specific revision suggestions.\n\n[Methodology section]: (Please paste your methodology)"
+        },
+        "writing-abstract": {
+          "label": "Help me optimize my abstract",
+          "description": "Improve academic standards and expression quality",
+          "prompt": "Please help me optimize the following abstract to meet academic standards:\n\nRequirements:\n1. Complete structure (background, purpose, methods, results, conclusions)\n2. Concise language, within 300 words\n3. Highlight research innovation and contributions\n4. Accurate keyword selection\n\n[Original abstract]: (Please paste your abstract)"
+        }
+      }
+    },
+    "literature-review": {
+      "label": "Find Promising Research Directions",
+      "description": "Enter your field of interest and Xiaoyan cross-analyzes from literature, policy, and practice.",
+      "tag": "Review Skills",
+      "tagColor": "purple",
+      "example": "Find unexplored research gaps in AIGC for education",
+      "prompts": {
+        "lit-review-field": {
+          "label": "Generate literature review framework",
+          "description": "Quickly build a systematic literature review structure",
+          "prompt": "Please generate a systematic literature review framework for the following research field:\n\n[Research field]: (Please fill in)\n\nFramework requirements:\n1. Development trajectory of the field (timeline)\n2. Core theories and representative studies\n3. Main research methods and paradigms\n4. Current controversies and debates\n5. Future research trends\n\nPlease also recommend 5-8 classic papers in the field."
+        },
+        "lit-review-theory": {
+          "label": "Match suitable theoretical frameworks",
+          "description": "Recommend appropriate theoretical support for research questions",
+          "prompt": "Please recommend suitable theoretical frameworks based on my research question:\n\n[Research question]: (Please describe)\n[Research subject]: (Please specify)\n[Research purpose]: (Please specify)\n\nPlease recommend 3-5 applicable theoretical frameworks, explaining for each:\n1. Core claims of the theory\n2. Fit with this research\n3. Considerations when applying the theory"
+        }
+      }
+    },
+    "theory-framework": {
+      "label": "Find Promising Research Directions",
+      "description": "Enter your field of interest and Xiaoyan cross-analyzes from literature, policy, and practice.",
+      "tag": "Literature Review",
+      "tagColor": "blue",
+      "example": "Find unexplored research gaps in AIGC in education",
+      "prompts": {
+        "theory-match": {
+          "label": "Find unexplored research gaps in AIGC for education",
+          "description": "Cross-analyze research gaps and theoretical deficiencies",
+          "prompt": "Please analyze AIGC research gaps in education from a theoretical perspective:\n\n1. Review existing theoretical frameworks\n2. Identify phenomena with insufficient theoretical explanation\n3. Identify cross-disciplinary theories that could be introduced\n4. Propose possible paths for theoretical innovation\n\nOutput: 3-5 research entry points with theoretical innovation value."
+        },
+        "theory-apply": {
+          "label": "Match theoretical frameworks for my research",
+          "description": "Precisely recommend suitable theoretical support",
+          "prompt": "Please match the most suitable theoretical framework for my research direction and explain how to apply it.\n\n[My research direction]: (Please describe)\n\nPlease recommend 2-3 most fitting theoretical frameworks, explaining:\n1. How to use the theory to explain my research phenomena\n2. How to operationalize core concepts\n3. Limitations to note when citing the theory"
+        }
+      }
+    }
+  }
+}

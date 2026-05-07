@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windows客户端下载</title>
+
+  <style>
+      body {
+          margin: 0;
+          font-family: "Microsoft YaHei", sans-serif;
+          background: #f5f7fb;
+      }
+
+      .page {
+          max-width: 900px;
+          margin: 0 auto;
+          padding: 40px 20px;
+      }
+
+      .title {
+          font-size: 28px;
+          font-weight: 700;
+          margin-bottom: 20px;
+      }
+
+      .list {
+          background: #fff;
+          border-radius: 12px;
+          overflow: hidden;
+          box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+      }
+
+      .item {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 18px 20px;
+          border-bottom: 1px solid #eee;
+      }
+
+      .item:last-child {
+          border-bottom: none;
+      }
+
+      .left {
+          display: flex;
+          align-items: center;
+          gap: 16px;
+      }
+
+      .icon {
+          font-size: 26px;
+      }
+
+      .name {
+          font-size: 16px;
+          font-weight: 600;
+      }
+
+      .meta {
+          font-size: 13px;
+          color: #888;
+          margin-top: 4px;
+      }
+
+      .tag {
+          display: inline-block;
+          margin-left: 6px;
+          padding: 2px 8px;
+          font-size: 12px;
+          border-radius: 10px;
+          background: #e6f0ff;
+          color: #1677ff;
+      }
+
+      .btn {
+          background: #1677ff;
+          color: #fff;
+          border: none;
+          padding: 8px 18px;
+          border-radius: 20px;
+          cursor: pointer;
+      }
+
+      .btn:hover {
+          background: #0f62d9;
+      }
+  </style>
+</head>
+
+<body>
+<div class="page">
+
+  <div class="title">Windows 客户端下载</div>
+
+  <div class="list" id="list"></div>
+
+</div>
+
+<script>
+  const versions = [
+    {
+      name: "Windows 客户端 V1.0.0-beta",
+      tag: "测试版",
+      date: "2026-04-28",
+      url: "https://picxtest.cnki.net/claw/%E5%B0%8F%E7%A0%94%E5%8A%A9%E6%89%8B.zip"
+    }
+  ]
+
+  const list = document.getElementById('list')
+
+  // 渲染列表
+  versions.forEach(item => {
+    const div = document.createElement('div')
+    div.className = 'item'
+
+    div.innerHTML = `
+      <div class="left">
+        <div class="icon">💻</div>
+        <div>
+          <div class="name">
+            ${item.name}
+            <span class="tag">${item.tag}</span>
+          </div>
+          <div class="meta">
+            大小：${item.size} ｜ 更新时间：${item.date}
+          </div>
+        </div>
+      </div>
+      <button class="btn" onclick="downloadFile('${item.url}')">下载</button>
+    `
+
+    list.appendChild(div)
+  })
+
+  function downloadFile(url) {
+    const a = document.createElement('a')
+    a.href = url
+    a.target = '_blank'
+    document.body.appendChild(a)
+    a.click()
+    document.body.removeChild(a)
+  }
+</script>
+
+</body>
+</html>

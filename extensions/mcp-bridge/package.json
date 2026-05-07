@@ -1,0 +1,27 @@
+{
+  "name": "@cnki/openclaw-openx-mcp-bridge",
+  "version": "1.0.0",
+  "description": "Expose OpenX local MCP bridge tools as native OpenClaw tools.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "openclaw.plugin.json",
+    "package.json"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsup index.ts --format esm --target node22 --clean",
+    "pack:local": "npm run build && npm pack"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}

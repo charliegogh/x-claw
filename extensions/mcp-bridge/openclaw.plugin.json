@@ -1,0 +1,69 @@
+{
+  "id": "openx-mcp-bridge",
+  "name": "OpenX MCP Bridge",
+  "description": "Expose OpenX local MCP bridge tools as native OpenClaw tools.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "endpoint",
+      "tools"
+    ],
+    "properties": {
+      "endpoint": {
+        "type": "string",
+        "minLength": 1,
+        "default": "http://127.0.0.1:18790/openx/mcp/call",
+        "description": "Local OpenX MCP bridge endpoint."
+      },
+      "requestTimeoutMs": {
+        "type": "number",
+        "minimum": 1000,
+        "default": 30000,
+        "description": "Request timeout in milliseconds."
+      },
+      "tools": {
+        "type": "array",
+        "description": "MCP tools exposed to OpenClaw.",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "mcpTool",
+            "description"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Native OpenClaw tool name exposed to the model."
+            },
+            "mcpTool": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Real MCP tool name sent to OpenX MCP bridge."
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Tool description shown to the model."
+            },
+            "inputSchema": {
+              "type": "object",
+              "description": "JSON Schema for tool input arguments."
+            },
+            "defaultArguments": {
+              "type": "object",
+              "description": "Default arguments merged into every MCP call."
+            },
+            "meta": {
+              "type": "object",
+              "description": "Default meta information sent to OpenX MCP bridge."
+            }
+          }
+        }
+      }
+    }
+  }
+}
